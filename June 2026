@@ -1,128 +1,135 @@
-# Smart Contract Security Portfolio
+# Gerald Clemons — Blockchain Security Researcher
 
-Smart contract security researcher focused on **Solidity/EVM and Rust/Solana**, with experience across private audits, competitive reviews, and bug bounty programs. Security work has included DeFi, vaults, RWA protocols, yield systems, and protocol infrastructure.
+Security researcher working across **Solidity/EVM, Rust/Solana, and Move/Sui**.
 
-## Highlights
+Experience includes **private security audits, competitive audits, and live bug bounty programs**, with validated High-severity findings across public competitions and multiple accepted bounty reports.
+
+Primary areas of review include **DeFi, vaults, yield systems, RWA protocols, access control, accounting, cross-contract interactions, and protocol infrastructure**.
+
+## Selected Results
 
 - **6th place** — Cantina Reserve Governor
-- **22nd place** — Code4rena Olas
-- Validated **High-severity findings** on Code4rena and Sherlock
+- **Validated High** — Code4rena Olas
+- **Validated High** — Sherlock Current Finance
 - **2 accepted CertiK bug bounties** — Medium and Low severity
 - Multiple private security reviews with **Kann Audits** and **Guild Audits**
 - Graduate of the **Rektoff Solana Security Bootcamp**
-- Experience across **Solidity/EVM and Rust/Solana security**
+- Security experience across **Solidity/EVM, Rust/Solana, and Move/Sui**
+
+## Security Stack
+
+**Languages / ecosystems**
+- Solidity / EVM
+- Rust / Solana
+- Move / Sui
+
+**Methodology**
+- Manual code review
+- Foundry testing and fuzzing
+- Invariant analysis
+- Static analysis
+- Exploit and PoC development
+- Deployment and production-state validation
+- AI-assisted large-codebase review
 
 ---
 
-# 2026
+# Private Security Audits
 
-## Private Audits
+## IZKONEN — Kann Audits
+**August 2026**
 
-### IZKONEN
+Private security review conducted with Kann Audits.
 
-- **Date:** August 2026
-- **Engagement:** Private security review with Kann Audits
-- **Report:**&#x20;
+[View audit report](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/IZKONEN-security-review-2026-08-18.pdf)
 
-  [View audit report](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/IZKONEN-security-review-2026-08-18.pdf)
+## Castr.fun — Kann Audits
+**March 2026**
 
-### Castr.fun
+Private security review conducted with Kann Audits.
 
-- **Date:** March 2026
-- **Engagement:** Private security review with Kann Audits
-- **Report:**&#x20;
+[View audit report](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/Castr.fun-review-2026-08-13.pdf)
 
-  [View audit report](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/Castr.fun-review-2026-08-13.pdf)
+## APTree
+**April 2026**
 
-### APTree
+Private security review of a yield aggregation protocol.
 
-- **Date:** April 2026
-- **Protocol type:** Yield Aggregator
-- **Report:** Coming soon
+_Report pending publication._
+
+## LenBit — Guild Audits
+**December 2025**
+
+Private security review conducted with Guild Audits.
+
+[View audit report](https://github.com/geraldwclemons/LenBit-Audit-12-25/blob/main/Lenbit_Final_Reformatted.pdf)
 
 ---
 
-## Bug Bounties
+# Competitive Audits
 
-### CertiK — RWA Protocol
+## Cantina — Reserve Governor
+**April 2026**
 
-- **Date:** June 2026
-- **Engagement:** Bug bounty
+- **Placement:** 6th
+- **Validated findings:** 1 Medium
+
+[Cantina profile](https://cantina.xyz/u/strangermontana)
+
+## Code4rena — Olas
+**February 2026**
+
+- **Placement:** 22nd
+- **Validated findings:** 1 High
+
+[View validated submission](https://code4rena.com/audits/2026-01-olas/submissions/S-1207)  
+[Code4rena profile](https://code4rena.com/@StrangerMontana)
+
+## Sherlock — Current Finance
+**February 2026**
+
+- **Placement:** 33rd
+- **Validated findings:** 1 High
+
+[Sherlock profile](https://audits.sherlock.xyz/watson/Stranger_Montana)
+
+---
+
+# Bug Bounties
+
+## CertiK — RWA Protocol
+**June 2026**
+
 - **Result:** Accepted
 - **Severity:** Medium
 
-### CertiK — Vault Protocol
+## CertiK — Vault Protocol
+**April 2026**
 
-- **Date:** April 2026
-- **Engagement:** Bug bounty
 - **Result:** Accepted
 - **Severity:** Low
-- **Milestone:** First accepted bug bounty
+
+Additional live-protocol security research is omitted while reports remain private or under triage.
 
 ---
 
-## Competitive Audits
+# Training
 
-### Cantina — Reserve Governor
+## Rektoff — Solana Security Bootcamp
+**2026 — Graduate**
 
-- **Date:** April 2026
-- **Engagement:** Competitive audit
-- **Result:** **6th place**
-- **Validated findings:** 1 Medium
-- **Profile:**&#x20;
+Focused on:
 
-  [Cantina profile](https://cantina.xyz/u/strangermontana)
-
-### Code4rena — Olas
-
-- **Date:** February 2026
-- **Engagement:** Competitive audit
-- **Result:** **22nd place**
-- **Validated findings:** 1 High
-- **Finding:**&#x20;
-
-  [View submission](https://code4rena.com/audits/2026-01-olas/submissions/S-1207)
-- **Profile:**&#x20;
-
-  [Code4rena profile](https://code4rena.com/@StrangerMontana)
-
-### Sherlock - Current Finance 
-
-- **Date:** February 2026
-- **Engagement:** Competitive audit
-- **Result:** **33rd place**
-- **Validated findings:** 1 High
-- **Profile:**&#x20;
-
-  [Sherlock profile](https://audits.sherlock.xyz/watson/Stranger_Montana)
+- Rust
+- Solana program security
+- Account and signer validation
+- Vulnerability analysis
+- Exploit construction
+- Security review methodology
 
 ---
 
-## Security Training
-
-### Rektoff — Solana Security Bootcamp
-
-- **Date:** 2026
-- **Status:** Graduate
-- **Focus:** Rust, Solana program security, vulnerability analysis, and security review methodology
-
----
-
-# 2025
-
-## Private Audits
-
-### LenBit
-
-- **Date:** December 2025
-- **Engagement:** Private security review with Guild Audits
-- **Report:**&#x20;
-
-  [View audit report](https://github.com/geraldwclemons/LenBit-Audit-12-25/blob/main/Lenbit_Final_Reformatted.pdf)
-
----
-
-## Profiles
+# Profiles
 
 - [Cantina](https://cantina.xyz/u/strangermontana)
 - [Code4rena](https://code4rena.com/@StrangerMontana)
