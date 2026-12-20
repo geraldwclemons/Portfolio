@@ -1,42 +1,124 @@
-# Stranger8732 — Blockchain Security Researcher
+# Stranger8732 — Blockchain Infrastructure Security Researcher
 
-Security researcher working across **Solidity/EVM, Rust/Solana, and Move/Sui**.
+Independent security researcher specializing in **Layer 1 and Layer 2 blockchain infrastructure, node implementations, distributed systems, and protocol-level security**.
 
-Experience includes **private security audits, competitive audits, and live bug bounty programs**, with validated High-severity findings across public competitions and multiple accepted bounty reports.
+Research primarily focuses on **Go, Rust, and C++ blockchain implementations**, with additional security experience across Solidity/EVM, Solana, and Move/Sui.
 
-Primary areas of review include **DeFi, vaults, yield systems, RWA protocols, access control, accounting, cross-contract interactions, and protocol infrastructure**.
+Experience includes live bug bounty programs, competitive security audits, and private security engagements, with validated findings across blockchain execution environments, native protocol modules, resource management, and decentralized financial systems.
+
+## Primary Research Areas
+
+- Layer 1 and Layer 2 blockchain infrastructure
+- Node implementations and network availability
+- Consensus and state-machine correctness
+- Resource exhaustion and denial of service
+- Execution environments and rollup kernels
+- Cosmos SDK native modules and IBC infrastructure
+- Serialization, deserialization, and input validation
+- Protocol accounting and economic invariants
+- RWA infrastructure and compliance mechanisms
+- Cross-chain communication and interoperability
 
 ## Selected Results
 
-- **6th place** — Cantina Reserve Governor
-- **Validated High** — Code4rena Olas
-- **Validated High** — Sherlock Current Finance
-- **2 accepted CertiK bug bounties** — Medium and Low severity
-- Multiple private security reviews with **Kann Audits** and **Guild Audits**
-- Graduate of the **Rektoff Solana Security Bootcamp**
-- Security experience across **Solidity/EVM, Rust/Solana, and Move/Sui**
+- **2 High-severity bounties — Tezos Etherlink**
+- **2 accepted vulnerability reports — Undisclosed Layer 1 blockchain**
+- **4 Low-severity findings, including 2 Chief Findings — Base / Immunefi**
+- **6th place — Cantina Reserve Governor**
+- **Validated High — Code4rena Olas**
+- **Validated High — Sherlock Current Finance**
+- **2 accepted CertiK bug bounties — Medium and Low severity**
+- Multiple private security reviews with Kann Audits and Guild Audits
+- Graduate of the Rektoff Solana Security Bootcamp
 
-## Security Stack
+---
 
-**Languages / ecosystems**
-- Solidity / EVM
-- Rust / Solana
-- Move / Sui
+# Blockchain Infrastructure Security Research
 
-**Methodology**
-- Manual code review
-- Foundry testing and fuzzing
-- Invariant analysis
-- Static analysis
-- Exploit and PoC development
-- Deployment and production-state validation
-- AI-assisted large-codebase review
+## Tezos — Etherlink
+
+**2026 | Live Bug Bounty**
+
+Security research targeting the Etherlink rollup kernel and its execution environment.
+
+- **High — Execution-layer memory exhaustion.** Identified a vulnerability capable of exhausting available memory during transaction execution.
+- **High — Internal memory amplification.** Identified a separate resource-exhaustion vulnerability arising from internal execution and memory-allocation behavior.
+
+Both findings were accepted and rewarded.
+
+*Detailed vulnerability information is withheld for confidentiality.*
+
+## Undisclosed Layer 1 Blockchain
+
+**2026 | Confidential Bug Bounty**
+
+- **Medium — Node-level denial of service.** Identified a vulnerability affecting node availability.
+- **Accepted — Protocol-level restriction bypass.** Identified a logic vulnerability affecting the enforcement of protocol-defined restrictions.
+
+Both findings have been accepted.
+
+*Protocol identity, affected components, and technical details are withheld pending authorized disclosure.*
+
+## Base — Immunefi Security Competition
+
+**2026 | Layer 2 Infrastructure**
+
+Security research targeting Base's rollup infrastructure and supporting protocol components.
+
+- **4 validated Low-severity findings**
+- **2 Chief Findings**
+
+Research involved infrastructure-level security boundaries, execution behavior, resource management, and rollup-specific protocol assumptions.
+
+*Detailed vulnerability information is withheld.*
+
+---
+
+# Technical Capabilities
+
+## Languages and Ecosystems
+
+| Language | Research Focus |
+|---|---|
+| Go | Cosmos SDK, native blockchain modules, node implementations, networking |
+| Rust | Rollup kernels, execution environments, blockchain infrastructure, Solana |
+| C++ | Blockchain core implementations and protocol infrastructure |
+| Solidity | EVM protocols, DeFi, governance, and financial logic |
+| Move | Sui ecosystem and smart contract security |
+
+## Research Methodology
+
+- Manual source-code review
+- Historical vulnerability and patch analysis
+- Cross-module invariant analysis
+- State-machine and protocol logic analysis
+- Dimensional analysis
+- Static analysis and fuzz testing
+- Resource-consumption and availability testing
+- Production-keeper and integration-level testing
+- Vulnerability reproduction using production binaries
+- Isolated private-node and network testing
+- Mainnet-state reconstruction and validation
+- Reproducible proof-of-concept development
+- AI-assisted large-codebase security review
+
+## Infrastructure and Tooling
+
+- Linux and remote cloud environments
+- Go and Rust testing frameworks
+- Foundry and EVM security tooling
+- Fuzzing and invariant-testing frameworks
+- Private blockchain and validator deployments
+- Process-level resource monitoring and profiling
+- Memory-constrained execution testing
+- Git and historical commit analysis
 
 ---
 
 # Private Security Audits
 
 ## IZKONEN — Kann Audits
+
 **August 2026**
 
 Private security review conducted with Kann Audits.
@@ -44,6 +126,7 @@ Private security review conducted with Kann Audits.
 [View audit report](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/IZKONEN-security-review-2026-08-18.pdf)
 
 ## Castr.fun — Kann Audits
+
 **March 2026**
 
 Private security review conducted with Kann Audits.
@@ -51,13 +134,15 @@ Private security review conducted with Kann Audits.
 [View audit report](https://github.com/Kann-Audits/Kann-Audits/blob/main/reports/pdf-format/Castr.fun-review-2026-08-13.pdf)
 
 ## APTree
+
 **April 2026**
 
 Private security review of a yield aggregation protocol.
 
-_Report pending publication._
+*Report pending publication.*
 
 ## LenBit — Guild Audits
+
 **December 2025**
 
 Private security review conducted with Guild Audits.
@@ -66,9 +151,10 @@ Private security review conducted with Guild Audits.
 
 ---
 
-# Competitive Audits
+# Selected Competitive Audits
 
 ## Cantina — Reserve Governor
+
 **April 2026**
 
 - **Placement:** 6th
@@ -77,15 +163,18 @@ Private security review conducted with Guild Audits.
 [Cantina profile](https://cantina.xyz/u/strangermontana)
 
 ## Code4rena — Olas
+
 **February 2026**
 
 - **Placement:** 22nd
 - **Validated findings:** 1 High
 
-[View validated submission](https://code4rena.com/audits/2026-01-olas/submissions/S-1207)  
+[View validated submission](https://code4rena.com/audits/2026-01-olas/submissions/S-1207)
+
 [Code4rena profile](https://code4rena.com/@StrangerMontana)
 
 ## Sherlock — Current Finance
+
 **February 2026**
 
 - **Placement:** 33rd
@@ -95,27 +184,30 @@ Private security review conducted with Guild Audits.
 
 ---
 
-# Bug Bounties
+# Additional Bug Bounties
 
 ## CertiK — RWA Protocol
+
 **June 2026**
 
 - **Result:** Accepted
 - **Severity:** Medium
 
 ## CertiK — Vault Protocol
+
 **April 2026**
 
 - **Result:** Accepted
 - **Severity:** Low
 
-Additional live-protocol security research is omitted while reports remain private or under triage.
+Additional blockchain infrastructure research and vulnerability reports are omitted while under confidential disclosure or active triage.
 
 ---
 
 # Training
 
 ## Rektoff — Solana Security Bootcamp
+
 **2026 — Graduate**
 
 Focused on:
@@ -129,8 +221,12 @@ Focused on:
 
 ---
 
-# Profiles
+# Professional Profiles
 
 - [Cantina](https://cantina.xyz/u/strangermontana)
 - [Code4rena](https://code4rena.com/@StrangerMontana)
 - [Sherlock](https://audits.sherlock.xyz/watson/Stranger_Montana)
+
+---
+
+*Available for independent blockchain infrastructure security engagements, L1/L2 security audits, and specialized protocol security reviews.*
